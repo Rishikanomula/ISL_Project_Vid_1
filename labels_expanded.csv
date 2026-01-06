@@ -1,0 +1,688 @@
+file_name,class_id,gloss
+001_01.npy,1,are you free today
+001_02.npy,1,are you free today
+001_03.npy,1,are you free today
+001_04.npy,1,are you free today
+001_05.npy,1,are you free today
+001_06.npy,1,are you free today
+001_07.npy,1,are you free today
+002_01.npy,2,are you hiding something
+002_02.npy,2,are you hiding something
+002_03.npy,2,are you hiding something
+002_04.npy,2,are you hiding something
+002_05.npy,2,are you hiding something
+002_06.npy,2,are you hiding something
+002_07.npy,2,are you hiding something
+003_01.npy,3,bring water for me
+003_02.npy,3,bring water for me
+003_03.npy,3,bring water for me
+003_04.npy,3,bring water for me
+003_05.npy,3,bring water for me
+003_06.npy,3,bring water for me
+003_07.npy,3,bring water for me
+004_01.npy,4,can i help you
+004_02.npy,4,can i help you
+004_03.npy,4,can i help you
+004_04.npy,4,can i help you
+004_05.npy,4,can i help you
+004_06.npy,4,can i help you
+004_07.npy,4,can i help you
+004_08.npy,4,can i help you
+005_01.npy,5,can you repeat that please
+005_02.npy,5,can you repeat that please
+005_03.npy,5,can you repeat that please
+005_04.npy,5,can you repeat that please
+005_05.npy,5,can you repeat that please
+005_06.npy,5,can you repeat that please
+005_07.npy,5,can you repeat that please
+006_01.npy,6,comb your hair
+006_02.npy,6,comb your hair
+006_03.npy,6,comb your hair
+006_04.npy,6,comb your hair
+006_05.npy,6,comb your hair
+006_06.npy,6,comb your hair
+006_07.npy,6,comb your hair
+007_01.npy,7,congratulations
+007_02.npy,7,congratulations
+007_03.npy,7,congratulations
+007_04.npy,7,congratulations
+007_05.npy,7,congratulations
+007_06.npy,7,congratulations
+007_07.npy,7,congratulations
+008_01.npy,8,could you please talk slower
+008_02.npy,8,could you please talk slower
+008_03.npy,8,could you please talk slower
+008_04.npy,8,could you please talk slower
+008_05.npy,8,could you please talk slower
+008_06.npy,8,could you please talk slower
+008_07.npy,8,could you please talk slower
+009_01.npy,9,do me a favour
+009_02.npy,9,do me a favour
+009_03.npy,9,do me a favour
+009_04.npy,9,do me a favour
+009_05.npy,9,do me a favour
+009_06.npy,9,do me a favour
+009_07.npy,9,do me a favour
+010_01.npy,10,do not abuse him
+010_02.npy,10,do not abuse him
+010_03.npy,10,do not abuse him
+010_04.npy,10,do not abuse him
+010_05.npy,10,do not abuse him
+010_06.npy,10,do not abuse him
+011_01.npy,11,do not be stubborn
+011_02.npy,11,do not be stubborn
+011_03.npy,11,do not be stubborn
+011_04.npy,11,do not be stubborn
+011_05.npy,11,do not be stubborn
+011_06.npy,11,do not be stubborn
+012_01.npy,12,do not hurt me
+012_02.npy,12,do not hurt me
+012_03.npy,12,do not hurt me
+012_04.npy,12,do not hurt me
+012_05.npy,12,do not hurt me
+012_06.npy,12,do not hurt me
+012_07.npy,12,do not hurt me
+013_01.npy,13,do not make me angry
+013_02.npy,13,do not make me angry
+013_03.npy,13,do not make me angry
+013_04.npy,13,do not make me angry
+013_05.npy,13,do not make me angry
+013_06.npy,13,do not make me angry
+013_07.npy,13,do not make me angry
+014_01.npy,14,do not take it to the heart
+014_02.npy,14,do not take it to the heart
+014_03.npy,14,do not take it to the heart
+014_04.npy,14,do not take it to the heart
+014_05.npy,14,do not take it to the heart
+014_06.npy,14,do not take it to the heart
+014_07.npy,14,do not take it to the heart
+015_01.npy,15,do not worry
+015_02.npy,15,do not worry
+015_03.npy,15,do not worry
+015_04.npy,15,do not worry
+015_05.npy,15,do not worry
+015_06.npy,15,do not worry
+015_07.npy,15,do not worry
+016_01.npy,16,do you need something
+016_02.npy,16,do you need something
+016_03.npy,16,do you need something
+016_04.npy,16,do you need something
+016_05.npy,16,do you need something
+016_06.npy,16,do you need something
+016_07.npy,16,do you need something
+017_01.npy,17,go and sleep
+017_02.npy,17,go and sleep
+017_03.npy,17,go and sleep
+017_04.npy,17,go and sleep
+017_05.npy,17,go and sleep
+017_06.npy,17,go and sleep
+017_07.npy,17,go and sleep
+017_08.npy,17,go and sleep
+018_01.npy,18,had your food
+018_02.npy,18,had your food
+018_03.npy,18,had your food
+018_04.npy,18,had your food
+018_05.npy,18,had your food
+018_06.npy,18,had your food
+018_07.npy,18,had your food
+019_01.npy,19,he came by train
+019_02.npy,19,he came by train
+019_03.npy,19,he came by train
+019_04.npy,19,he came by train
+019_05.npy,19,he came by train
+019_06.npy,19,he came by train
+019_07.npy,19,he came by train
+020_01.npy,20,He is going into the room
+020_02.npy,20,He is going into the room
+020_03.npy,20,He is going into the room
+020_04.npy,20,He is going into the room
+020_05.npy,20,He is going into the room
+020_06.npy,20,He is going into the room
+020_07.npy,20,He is going into the room
+021_01.npy,21,he is on the way
+021_02.npy,21,he is on the way
+021_03.npy,21,he is on the way
+021_04.npy,21,he is on the way
+021_05.npy,21,he is on the way
+021_06.npy,21,he is on the way
+022_01.npy,22,he she is my friend
+022_02.npy,22,he she is my friend
+022_03.npy,22,he she is my friend
+022_04.npy,22,he she is my friend
+022_05.npy,22,he she is my friend
+022_06.npy,22,he she is my friend
+022_07.npy,22,he she is my friend
+023_01.npy,23,he would be coming today
+023_02.npy,23,he would be coming today
+023_03.npy,23,he would be coming today
+023_04.npy,23,he would be coming today
+023_05.npy,23,he would be coming today
+023_06.npy,23,he would be coming today
+023_07.npy,23,he would be coming today
+024_01.npy,24,help me
+024_02.npy,24,help me
+024_03.npy,24,help me
+024_04.npy,24,help me
+024_05.npy,24,help me
+024_06.npy,24,help me
+024_07.npy,24,help me
+025_01.npy,25,hi how are you
+025_02.npy,25,hi how are you
+025_03.npy,25,hi how are you
+025_04.npy,25,hi how are you
+025_05.npy,25,hi how are you
+025_06.npy,25,hi how are you
+025_07.npy,25,hi how are you
+026_01.npy,26,how are things
+026_02.npy,26,how are things
+026_03.npy,26,how are things
+026_04.npy,26,how are things
+026_05.npy,26,how are things
+026_06.npy,26,how are things
+027_01.npy,27,how can i help you
+027_02.npy,27,how can i help you
+027_03.npy,27,how can i help you
+027_04.npy,27,how can i help you
+027_05.npy,27,how can i help you
+027_06.npy,27,how can i help you
+027_07.npy,27,how can i help you
+028_01.npy,28,how can i trust you
+028_02.npy,28,how can i trust you
+028_03.npy,28,how can i trust you
+028_04.npy,28,how can i trust you
+028_05.npy,28,how can i trust you
+028_06.npy,28,how can i trust you
+028_07.npy,28,how can i trust you
+029_01.npy,29,how dare you
+029_02.npy,29,how dare you
+029_03.npy,29,how dare you
+029_04.npy,29,how dare you
+029_05.npy,29,how dare you
+029_06.npy,29,how dare you
+029_07.npy,29,how dare you
+030_01.npy,30,how old are you
+030_02.npy,30,how old are you
+030_03.npy,30,how old are you
+030_04.npy,30,how old are you
+030_05.npy,30,how old are you
+030_06.npy,30,how old are you
+030_07.npy,30,how old are you
+031_01.npy,31,i am (age)
+031_02.npy,31,i am (age)
+031_03.npy,31,i am (age)
+031_04.npy,31,i am (age)
+031_05.npy,31,i am (age)
+031_06.npy,31,i am (age)
+032_01.npy,32,i am afraid of that
+032_02.npy,32,i am afraid of that
+032_03.npy,32,i am afraid of that
+032_04.npy,32,i am afraid of that
+032_05.npy,32,i am afraid of that
+032_06.npy,32,i am afraid of that
+032_07.npy,32,i am afraid of that
+033_01.npy,33,i am crying
+033_02.npy,33,i am crying
+033_03.npy,33,i am crying
+033_04.npy,33,i am crying
+033_05.npy,33,i am crying
+033_06.npy,33,i am crying
+033_07.npy,33,i am crying
+034_01.npy,34,i am feeling bored
+034_02.npy,34,i am feeling bored
+034_03.npy,34,i am feeling bored
+034_04.npy,34,i am feeling bored
+034_05.npy,34,i am feeling bored
+034_06.npy,34,i am feeling bored
+034_07.npy,34,i am feeling bored
+035_01.npy,35,i am feeling cold
+035_02.npy,35,i am feeling cold
+035_03.npy,35,i am feeling cold
+035_04.npy,35,i am feeling cold
+035_05.npy,35,i am feeling cold
+035_06.npy,35,i am feeling cold
+035_07.npy,35,i am feeling cold
+036_01.npy,36,i am fine. thank you sir
+036_02.npy,36,i am fine. thank you sir
+036_03.npy,36,i am fine. thank you sir
+036_04.npy,36,i am fine. thank you sir
+036_05.npy,36,i am fine. thank you sir
+036_06.npy,36,i am fine. thank you sir
+036_07.npy,36,i am fine. thank you sir
+037_01.npy,37,i am hungry
+037_02.npy,37,i am hungry
+037_03.npy,37,i am hungry
+037_04.npy,37,i am hungry
+037_05.npy,37,i am hungry
+037_06.npy,37,i am hungry
+037_07.npy,37,i am hungry
+038_01.npy,38,i am in dilemma what to do
+038_02.npy,38,i am in dilemma what to do
+038_03.npy,38,i am in dilemma what to do
+038_04.npy,38,i am in dilemma what to do
+038_05.npy,38,i am in dilemma what to do
+038_06.npy,38,i am in dilemma what to do
+038_07.npy,38,i am in dilemma what to do
+039_01.npy,39,i am not really sure
+039_02.npy,39,i am not really sure
+039_03.npy,39,i am not really sure
+039_04.npy,39,i am not really sure
+039_05.npy,39,i am not really sure
+039_06.npy,39,i am not really sure
+039_07.npy,39,i am not really sure
+040_01.npy,40,i am really grateful
+040_02.npy,40,i am really grateful
+040_03.npy,40,i am really grateful
+040_04.npy,40,i am really grateful
+040_05.npy,40,i am really grateful
+040_06.npy,40,i am really grateful
+040_07.npy,40,i am really grateful
+041_01.npy,41,i am sitting in the class
+041_02.npy,41,i am sitting in the class
+041_03.npy,41,i am sitting in the class
+041_04.npy,41,i am sitting in the class
+041_05.npy,41,i am sitting in the class
+041_06.npy,41,i am sitting in the class
+041_07.npy,41,i am sitting in the class
+042_01.npy,42,i am so sorry to hear that
+042_02.npy,42,i am so sorry to hear that
+042_03.npy,42,i am so sorry to hear that
+042_04.npy,42,i am so sorry to hear that
+042_05.npy,42,i am so sorry to hear that
+042_06.npy,42,i am so sorry to hear that
+042_07.npy,42,i am so sorry to hear that
+043_01.npy,43,i am suffering from fever
+043_02.npy,43,i am suffering from fever
+043_03.npy,43,i am suffering from fever
+043_04.npy,43,i am suffering from fever
+043_05.npy,43,i am suffering from fever
+043_06.npy,43,i am suffering from fever
+043_07.npy,43,i am suffering from fever
+044_01.npy,44,i am tired
+044_02.npy,44,i am tired
+044_03.npy,44,i am tired
+044_04.npy,44,i am tired
+044_05.npy,44,i am tired
+044_06.npy,44,i am tired
+044_07.npy,44,i am tired
+045_01.npy,45,i am very happy
+045_02.npy,45,i am very happy
+045_03.npy,45,i am very happy
+045_04.npy,45,i am very happy
+045_05.npy,45,i am very happy
+045_06.npy,45,i am very happy
+046_01.npy,46,i can not help you there
+046_02.npy,46,i can not help you there
+046_03.npy,46,i can not help you there
+046_04.npy,46,i can not help you there
+046_05.npy,46,i can not help you there
+046_06.npy,46,i can not help you there
+046_07.npy,46,i can not help you there
+047_01.npy,47,i do not agree
+047_02.npy,47,i do not agree
+047_03.npy,47,i do not agree
+047_04.npy,47,i do not agree
+047_05.npy,47,i do not agree
+047_06.npy,47,i do not agree
+047_07.npy,47,i do not agree
+048_01.npy,48,i do not like it
+048_02.npy,48,i do not like it
+048_03.npy,48,i do not like it
+048_04.npy,48,i do not like it
+048_05.npy,48,i do not like it
+048_06.npy,48,i do not like it
+048_07.npy,48,i do not like it
+049_01.npy,49,i do not mean it
+049_02.npy,49,i do not mean it
+049_03.npy,49,i do not mean it
+049_04.npy,49,i do not mean it
+049_05.npy,49,i do not mean it
+049_06.npy,49,i do not mean it
+049_07.npy,49,i do not mean it
+050_01.npy,50,i dont agree
+051_01.npy,51,i enjoyed a lot
+051_02.npy,51,i enjoyed a lot
+051_03.npy,51,i enjoyed a lot
+051_04.npy,51,i enjoyed a lot
+051_05.npy,51,i enjoyed a lot
+051_06.npy,51,i enjoyed a lot
+051_07.npy,51,i enjoyed a lot
+051_08.npy,51,i enjoyed a lot
+052_01.npy,52,i got hurt
+052_02.npy,52,i got hurt
+052_03.npy,52,i got hurt
+052_04.npy,52,i got hurt
+052_05.npy,52,i got hurt
+052_06.npy,52,i got hurt
+052_07.npy,52,i got hurt
+053_01.npy,53,i like you i love you
+053_02.npy,53,i like you i love you
+053_03.npy,53,i like you i love you
+053_04.npy,53,i like you i love you
+053_05.npy,53,i like you i love you
+053_06.npy,53,i like you i love you
+053_07.npy,53,i like you i love you
+053_08.npy,53,i like you i love you
+054_01.npy,54,i need water
+054_02.npy,54,i need water
+054_03.npy,54,i need water
+054_04.npy,54,i need water
+054_05.npy,54,i need water
+054_06.npy,54,i need water
+054_07.npy,54,i need water
+055_01.npy,55,i promise
+055_02.npy,55,i promise
+055_03.npy,55,i promise
+055_04.npy,55,i promise
+055_05.npy,55,i promise
+055_06.npy,55,i promise
+055_07.npy,55,i promise
+056_01.npy,56,i really appreciate it
+056_02.npy,56,i really appreciate it
+056_03.npy,56,i really appreciate it
+056_04.npy,56,i really appreciate it
+056_05.npy,56,i really appreciate it
+056_06.npy,56,i really appreciate it
+056_07.npy,56,i really appreciate it
+057_01.npy,57,i somehow got to know about it
+057_02.npy,57,i somehow got to know about it
+057_03.npy,57,i somehow got to know about it
+057_04.npy,57,i somehow got to know about it
+057_05.npy,57,i somehow got to know about it
+057_06.npy,57,i somehow got to know about it
+057_07.npy,57,i somehow got to know about it
+058_01.npy,58,i was stopped by some one
+058_02.npy,58,i was stopped by some one
+058_03.npy,58,i was stopped by some one
+058_04.npy,58,i was stopped by some one
+058_05.npy,58,i was stopped by some one
+058_06.npy,58,i was stopped by some one
+058_07.npy,58,i was stopped by some one
+059_01.npy,59,it does not make any difference to me
+059_02.npy,59,it does not make any difference to me
+059_03.npy,59,it does not make any difference to me
+059_04.npy,59,it does not make any difference to me
+059_05.npy,59,it does not make any difference to me
+059_06.npy,59,it does not make any difference to me
+059_07.npy,59,it does not make any difference to me
+060_01.npy,60,it was nice chatting with you
+060_02.npy,60,it was nice chatting with you
+060_03.npy,60,it was nice chatting with you
+060_04.npy,60,it was nice chatting with you
+060_05.npy,60,it was nice chatting with you
+060_06.npy,60,it was nice chatting with you
+060_07.npy,60,it was nice chatting with you
+061_01.npy,61,let him take time
+061_02.npy,61,let him take time
+061_03.npy,61,let him take time
+061_04.npy,61,let him take time
+061_05.npy,61,let him take time
+061_06.npy,61,let him take time
+061_07.npy,61,let him take time
+062_01.npy,62,my name is xxxxxxxx
+062_02.npy,62,my name is xxxxxxxx
+062_03.npy,62,my name is xxxxxxxx
+062_04.npy,62,my name is xxxxxxxx
+062_05.npy,62,my name is xxxxxxxx
+062_06.npy,62,my name is xxxxxxxx
+062_07.npy,62,my name is xxxxxxxx
+063_01.npy,63,nice to meet you
+063_02.npy,63,nice to meet you
+063_03.npy,63,nice to meet you
+063_04.npy,63,nice to meet you
+063_05.npy,63,nice to meet you
+063_06.npy,63,nice to meet you
+063_07.npy,63,nice to meet you
+064_01.npy,64,No need to worry dont worry
+065_01.npy,65,now onwards he will never hurt you
+065_02.npy,65,now onwards he will never hurt you
+065_03.npy,65,now onwards he will never hurt you
+065_04.npy,65,now onwards he will never hurt you
+065_05.npy,65,now onwards he will never hurt you
+065_06.npy,65,now onwards he will never hurt you
+066_01.npy,66,pour some more water into the glass
+066_02.npy,66,pour some more water into the glass
+066_03.npy,66,pour some more water into the glass
+066_04.npy,66,pour some more water into the glass
+066_05.npy,66,pour some more water into the glass
+066_06.npy,66,pour some more water into the glass
+066_07.npy,66,pour some more water into the glass
+067_01.npy,67,prepare the bed
+067_02.npy,67,prepare the bed
+067_03.npy,67,prepare the bed
+067_04.npy,67,prepare the bed
+067_05.npy,67,prepare the bed
+067_06.npy,67,prepare the bed
+067_07.npy,67,prepare the bed
+068_01.npy,68,serve the food
+068_02.npy,68,serve the food
+068_03.npy,68,serve the food
+068_04.npy,68,serve the food
+068_05.npy,68,serve the food
+068_06.npy,68,serve the food
+068_07.npy,68,serve the food
+068_08.npy,68,serve the food
+068_09.npy,68,serve the food
+069_01.npy,69,shall we go outside
+069_02.npy,69,shall we go outside
+069_03.npy,69,shall we go outside
+069_04.npy,69,shall we go outside
+069_05.npy,69,shall we go outside
+069_06.npy,69,shall we go outside
+069_07.npy,69,shall we go outside
+070_01.npy,70,speak softly
+070_02.npy,70,speak softly
+070_03.npy,70,speak softly
+070_04.npy,70,speak softly
+070_05.npy,70,speak softly
+070_06.npy,70,speak softly
+070_07.npy,70,speak softly
+070_08.npy,70,speak softly
+071_01.npy,71,take care of yourself
+071_02.npy,71,take care of yourself
+071_03.npy,71,take care of yourself
+071_04.npy,71,take care of yourself
+071_05.npy,71,take care of yourself
+071_06.npy,71,take care of yourself
+071_07.npy,71,take care of yourself
+072_01.npy,72,tell me truth
+072_02.npy,72,tell me truth
+072_03.npy,72,tell me truth
+072_04.npy,72,tell me truth
+072_05.npy,72,tell me truth
+072_06.npy,72,tell me truth
+073_01.npy,73,thank you so much
+073_02.npy,73,thank you so much
+073_03.npy,73,thank you so much
+073_04.npy,73,thank you so much
+073_05.npy,73,thank you so much
+073_06.npy,73,thank you so much
+073_07.npy,73,thank you so much
+074_01.npy,74,that is so kind of you
+074_02.npy,74,that is so kind of you
+074_03.npy,74,that is so kind of you
+074_04.npy,74,that is so kind of you
+074_05.npy,74,that is so kind of you
+074_06.npy,74,that is so kind of you
+074_07.npy,74,that is so kind of you
+075_01.npy,75,This place is beautiful
+075_02.npy,75,This place is beautiful
+075_03.npy,75,This place is beautiful
+075_04.npy,75,This place is beautiful
+075_05.npy,75,This place is beautiful
+075_06.npy,75,This place is beautiful
+075_07.npy,75,This place is beautiful
+076_01.npy,76,try to understand
+076_02.npy,76,try to understand
+076_03.npy,76,try to understand
+076_04.npy,76,try to understand
+076_05.npy,76,try to understand
+076_06.npy,76,try to understand
+076_07.npy,76,try to understand
+077_01.npy,77,turn on light turn off light
+077_02.npy,77,turn on light turn off light
+077_03.npy,77,turn on light turn off light
+077_04.npy,77,turn on light turn off light
+077_05.npy,77,turn on light turn off light
+077_06.npy,77,turn on light turn off light
+077_07.npy,77,turn on light turn off light
+078_01.npy,78,we are all with you
+078_02.npy,78,we are all with you
+078_03.npy,78,we are all with you
+078_04.npy,78,we are all with you
+078_05.npy,78,we are all with you
+078_06.npy,78,we are all with you
+078_07.npy,78,we are all with you
+079_01.npy,79,wear the shirt
+079_02.npy,79,wear the shirt
+079_03.npy,79,wear the shirt
+079_04.npy,79,wear the shirt
+079_05.npy,79,wear the shirt
+079_06.npy,79,wear the shirt
+079_07.npy,79,wear the shirt
+080_01.npy,80,what are you doing
+080_02.npy,80,what are you doing
+080_03.npy,80,what are you doing
+080_04.npy,80,what are you doing
+080_05.npy,80,what are you doing
+080_06.npy,80,what are you doing
+080_07.npy,80,what are you doing
+081_01.npy,81,what did you tell him
+081_02.npy,81,what did you tell him
+081_03.npy,81,what did you tell him
+081_04.npy,81,what did you tell him
+081_05.npy,81,what did you tell him
+081_06.npy,81,what did you tell him
+081_07.npy,81,what did you tell him
+082_01.npy,82,what do you do
+082_02.npy,82,what do you do
+082_03.npy,82,what do you do
+082_04.npy,82,what do you do
+082_05.npy,82,what do you do
+082_06.npy,82,what do you do
+083_01.npy,83,what do you think
+083_02.npy,83,what do you think
+083_03.npy,83,what do you think
+083_04.npy,83,what do you think
+083_05.npy,83,what do you think
+083_06.npy,83,what do you think
+083_07.npy,83,what do you think
+084_01.npy,84,what do you want to become
+084_02.npy,84,what do you want to become
+084_03.npy,84,what do you want to become
+084_04.npy,84,what do you want to become
+084_05.npy,84,what do you want to become
+084_06.npy,84,what do you want to become
+084_07.npy,84,what do you want to become
+085_01.npy,85,what happened
+085_02.npy,85,what happened
+085_03.npy,85,what happened
+085_04.npy,85,what happened
+085_05.npy,85,what happened
+085_06.npy,85,what happened
+086_01.npy,86,what have you planned for your career
+086_02.npy,86,what have you planned for your career
+086_03.npy,86,what have you planned for your career
+087_01.npy,87,what is your phone number
+087_02.npy,87,what is your phone number
+087_03.npy,87,what is your phone number
+087_04.npy,87,what is your phone number
+087_05.npy,87,what is your phone number
+087_06.npy,87,what is your phone number
+087_07.npy,87,what is your phone number
+088_01.npy,88,what you want
+088_02.npy,88,what you want
+088_03.npy,88,what you want
+088_04.npy,88,what you want
+088_05.npy,88,what you want
+088_06.npy,88,what you want
+088_07.npy,88,what you want
+089_01.npy,89,when will the train leave
+089_02.npy,89,when will the train leave
+089_03.npy,89,when will the train leave
+089_04.npy,89,when will the train leave
+089_05.npy,89,when will the train leave
+089_06.npy,89,when will the train leave
+089_07.npy,89,when will the train leave
+090_01.npy,90,where are you from
+090_02.npy,90,where are you from
+090_03.npy,90,where are you from
+090_04.npy,90,where are you from
+090_05.npy,90,where are you from
+090_06.npy,90,where are you from
+091_01.npy,91,which college school are you from
+091_02.npy,91,which college school are you from
+091_03.npy,91,which college school are you from
+091_04.npy,91,which college school are you from
+091_05.npy,91,which college school are you from
+091_06.npy,91,which college school are you from
+091_07.npy,91,which college school are you from
+092_01.npy,92,who are you
+092_02.npy,92,who are you
+092_03.npy,92,who are you
+092_04.npy,92,who are you
+092_05.npy,92,who are you
+092_06.npy,92,who are you
+092_07.npy,92,who are you
+093_01.npy,93,why are you angry
+093_02.npy,93,why are you angry
+093_03.npy,93,why are you angry
+093_04.npy,93,why are you angry
+093_05.npy,93,why are you angry
+093_06.npy,93,why are you angry
+093_07.npy,93,why are you angry
+094_01.npy,94,why are you crying
+094_02.npy,94,why are you crying
+094_03.npy,94,why are you crying
+094_04.npy,94,why are you crying
+094_05.npy,94,why are you crying
+094_06.npy,94,why are you crying
+094_07.npy,94,why are you crying
+095_01.npy,95,why are you disappointed
+095_02.npy,95,why are you disappointed
+095_03.npy,95,why are you disappointed
+095_04.npy,95,why are you disappointed
+095_05.npy,95,why are you disappointed
+095_06.npy,95,why are you disappointed
+095_07.npy,95,why are you disappointed
+096_01.npy,96,you are bad
+096_02.npy,96,you are bad
+096_03.npy,96,you are bad
+096_04.npy,96,you are bad
+096_05.npy,96,you are bad
+096_06.npy,96,you are bad
+096_07.npy,96,you are bad
+096_08.npy,96,you are bad
+097_01.npy,97,you are good
+097_02.npy,97,you are good
+097_03.npy,97,you are good
+097_04.npy,97,you are good
+097_05.npy,97,you are good
+097_06.npy,97,you are good
+097_07.npy,97,you are good
+098_01.npy,98,you are welcome
+098_02.npy,98,you are welcome
+098_03.npy,98,you are welcome
+098_04.npy,98,you are welcome
+098_05.npy,98,you are welcome
+098_06.npy,98,you are welcome
+098_07.npy,98,you are welcome
+099_01.npy,99,you can do it
+099_02.npy,99,you can do it
+099_03.npy,99,you can do it
+099_04.npy,99,you can do it
+099_05.npy,99,you can do it
+099_06.npy,99,you can do it
+099_07.npy,99,you can do it
+100_01.npy,100,"you do anything, i do not care"
+100_02.npy,100,"you do anything, i do not care"
+100_03.npy,100,"you do anything, i do not care"
+100_04.npy,100,"you do anything, i do not care"
+100_05.npy,100,"you do anything, i do not care"
+100_06.npy,100,"you do anything, i do not care"
+101_01.npy,101,"you need a medicine, take this one"
+101_02.npy,101,"you need a medicine, take this one"
+101_03.npy,101,"you need a medicine, take this one"
+101_04.npy,101,"you need a medicine, take this one"
+101_05.npy,101,"you need a medicine, take this one"
+101_06.npy,101,"you need a medicine, take this one"
+101_07.npy,101,"you need a medicine, take this one"

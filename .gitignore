@@ -1,0 +1,7 @@
+"*.npy" 
+"*.h5" 
+data/
+extra/
+__pycache__/
+.vscode/
+
